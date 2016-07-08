@@ -42,14 +42,14 @@ SolidWorks
 Fusion360
 FreeCAD
 
- 1. Case for the Jotter Mobile
- 2. Case for the Stationary Beacon
-* bluetooth, RF24L01 + battery, battery charger, main processor with usb (32u4)
- 3. Case for the Stationary Recorder
- * bluetooth, RF24L01 + attiny85
- * main processor (32u4) with usb
- * SD card
- * battery + battery charger)
- * does not have IR or wifi or microphones
- 3. Case for the Office Mobile
+ * Case for the Jotter Mobile
+ * Case for the Stationary Beacon
+ * * bluetooth, RF24L01 + battery, battery charger, main processor with usb (32u4)
+ * Case for the Stationary Recorder
+ * * bluetooth, RF24L01 + attiny85
+ * * main processor (32u4) with usb
+ * * SD card
+ * * battery + battery charger)
+ * * does not have IR or wifi or microphones
+ * Case for the Office Mobile
 
