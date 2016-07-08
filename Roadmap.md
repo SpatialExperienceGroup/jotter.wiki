@@ -3,10 +3,10 @@ Jotter Stationary
 Jotter Mobile
 
 ESP8266 module - test audio processing
- 1 receive audio and show on a serial monitor or websocket
- 2 run DFT on the audio and get frequency bands
- 3 determine what is meaningful
- 4 create API to tell the ESP8266 what you want it to return and how many DFT samples, etc
+1. receive audio and show on a serial monitor or websocket
+2. run DFT on the audio and get frequency bands
+3. determine what is meaningful
+4. create API to tell the ESP8266 what you want it to return and how many DFT samples, etc
 
 RF24L01 BLE module with attiny85 - test listen and transmit beacon data to serial monitor
 # transmit beacon on one chip
