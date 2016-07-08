@@ -9,26 +9,26 @@ ESP8266 module - test audio processing
  4. create API to tell the ESP8266 what you want it to return and how many DFT samples, etc
 
 RF24L01 BLE module with attiny85 - test listen and transmit beacon data to serial monitor
-# transmit beacon on one chip
-# receive a beacon on one chip
-# transmit and receive a beacon on a single chip
-# create API to set the beacon ID to transmit, and to filter signals by a specific header
+ 1. transmit beacon on one chip
+ 2. receive a beacon on one chip
+ 3. transmit and receive a beacon on a single chip
+ 4. create API to set the beacon ID to transmit, and to filter signals by a specific header
 
 IR module VS1838B transmitter - 
-# transmit signal on one attiny85
-# create API to tell it what the ID is and the transmit frequency/duration
+ 1. transmit signal on one attiny85
+ 2. create API to tell it what the ID is and the transmit frequency/duration
 
 IR module VS1838B receiver - 
-# receive signal on one attiny85
-# create API to pass data along to main processor
+ 1. receive signal on one attiny85
+ 2. create API to pass data along to main processor
 
 Main processor
 main chip - for now using arduino uno r3
 move to cortex-m0 or cortex-m4
-# build API to send and receive data from modules; I2C/TWI? or Serial
+ 1. build API to send and receive data from modules; I2C/TWI? or Serial
 
 Battery
-# create circuit with battery charging circuit as arduino shield
+ 1. create circuit with battery charging circuit as arduino shield
 
 SD Card
-# create circuit to save data as arduino shield
+ 1. create circuit to save data as arduino shield
