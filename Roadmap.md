@@ -1,6 +1,9 @@
 July 2016
 Jotter Stationary
 Jotter Mobile
+Office Mobile
+
+Electronics:
 
 ESP8266 module - test audio processing
  1. receive audio and show on a serial monitor or websocket
@@ -32,3 +35,15 @@ Battery
 
 SD Card
  1. create circuit to save data as arduino shield
+
+Form:
+Feature-based Parametric Solid Modelers
+SolidWorks
+Fusion360
+FreeCAD
+
+ 1. Case for the Jotter Mobile
+ 2. Case for the Stationary (just bluetooth, RF24L01 + attiny85, main processor + SD card + battery + battery charger)
+  does not have IR or wifi or microphones
+ 3. Case for the Office Mobile
+
