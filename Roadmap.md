@@ -22,3 +22,13 @@ IR module VS1838B receiver -
 1. receive signal on one attiny85
 2. create API to pass data along to main processor
 
+Main processor
+main chip - for now using arduino uno r3
+move to cortex-m0 or cortex-m4
+1. build API to send and receive data from modules; I2C/TWI? or Serial
+
+Battery
+1. create circuit with battery charging circuit as arduino shield
+
+SD Card
+1. create circuit to save data as arduino shield
