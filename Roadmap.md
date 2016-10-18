@@ -47,17 +47,17 @@ move to cortex-m0 or cortex-m4
 
 ## Feature-based Parametric Solid Modelers
 
-SolidWorks
-Fusion360
-FreeCAD
+- SolidWorks
+- Fusion360
+- FreeCAD
 
-### Case for the Jotter Mobile
+## Case for the Jotter Mobile
 
-### Case for the Stationary Beacon
+## Case for the Stationary Beacon
 
 - bluetooth, RF24L01 + battery, battery charger, main processor with usb (32u4)
 
-### Case for the Stationary Recorder
+## Case for the Stationary Recorder
 
 - bluetooth, RF24L01 + attiny85
 - main processor (32u4) with usb
@@ -65,4 +65,4 @@ FreeCAD
 - battery + battery charger)
 - does not have IR or wifi or microphones
 
-### Case for the Office Mobile
+## Case for the Office Mobile
